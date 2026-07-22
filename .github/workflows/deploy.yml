@@ -80,4 +80,4 @@ jobs:
       - name: Deploy
         id: deploy
         if: ${{ steps.site.outputs.found == 'true' }}
-        uses: actions/deploy-pages@v4
+        uses: actions/deploy-pages@v5
